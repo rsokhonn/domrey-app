@@ -1,0 +1,142 @@
+import { MenuItem } from '@/types';
+
+export const menuItems: MenuItem[] = [
+  // Cocktails - Highlights
+  {
+    id: '1',
+    name: 'Negroni',
+    description: 'Bold & Bitter',
+    price: 16,
+    category: 'cocktails',
+    image: '/images/negroni.jpg',
+    isHighlight: true,
+  },
+  {
+    id: '2',
+    name: 'Dry Martini',
+    description: 'Classic & Elegant',
+    price: 18,
+    category: 'cocktails',
+    image: '/images/martini.jpg',
+    isHighlight: true,
+  },
+  {
+    id: '3',
+    name: 'Mojito',
+    description: 'Refreshing & Minty',
+    price: 14,
+    category: 'cocktails',
+    image: '/images/mojito.jpg',
+    isHighlight: true,
+  },
+
+  // More Cocktails
+  {
+    id: '4',
+    name: 'Old Fashioned',
+    description: 'Timeless & Sophisticated',
+    price: 17,
+    category: 'cocktails',
+    image: '/images/old-fashioned.jpg',
+  },
+  {
+    id: '5',
+    name: 'Margarita',
+    description: 'Tangy & Vibrant',
+    price: 15,
+    category: 'cocktails',
+    image: '/images/margarita.jpg',
+  },
+  {
+    id: '6',
+    name: 'Whiskey Sour',
+    description: 'Smooth & Citrusy',
+    price: 16,
+    category: 'cocktails',
+    image: '/images/whiskey-sour.jpg',
+  },
+  {
+    id: '7',
+    name: 'Manhattan',
+    description: 'Rich & Complex',
+    price: 18,
+    category: 'cocktails',
+    image: '/images/manhattan.jpg',
+  },
+  {
+    id: '8',
+    name: 'Espresso Martini',
+    description: 'Bold & Energizing',
+    price: 17,
+    category: 'cocktails',
+    image: '/images/espresso-martini.jpg',
+  },
+
+  // Whiskey
+  {
+    id: '9',
+    name: 'Macallan 12',
+    description: 'Premium Scotch',
+    price: 25,
+    category: 'whiskey',
+    image: '/images/macallan.jpg',
+  },
+  {
+    id: '10',
+    name: 'Glenfiddich 15',
+    description: 'Rich & Smooth',
+    price: 22,
+    category: 'whiskey',
+    image: '/images/glenfiddich.jpg',
+  },
+  {
+    id: '11',
+    name: 'Johnnie Walker Blue',
+    description: 'Ultra Premium Blend',
+    price: 35,
+    category: 'whiskey',
+    image: '/images/johnnie-walker.jpg',
+  },
+  {
+    id: '12',
+    name: 'Lagavulin 16',
+    description: 'Smoky & Peaty',
+    price: 28,
+    category: 'whiskey',
+    image: '/images/lagavulin.jpg',
+  },
+
+  // Beer
+  {
+    id: '13',
+    name: 'Angkor Beer',
+    description: 'Local Favorite',
+    price: 3,
+    category: 'beer',
+    image: '/images/angkor.jpg',
+  },
+  {
+    id: '14',
+    name: 'Cambodia Beer',
+    description: 'Crisp & Refreshing',
+    price: 3,
+    category: 'beer',
+    image: '/images/cambodia.jpg',
+  },
+  {
+    id: '15',
+    name: 'Heineken',
+    description: 'International Classic',
+    price: 5,
+    category: 'beer',
+    image: '/images/heineken.jpg',
+  },
+  {
+    id: '16',
+    name: 'Tiger Beer',
+    description: 'Bold & Crisp',
+    price: 4,
+    category: 'beer',
+    image: '/images/tiger.jpg',
+  },
+];
